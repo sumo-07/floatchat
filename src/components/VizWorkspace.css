@@ -1,0 +1,47 @@
+.viz-workspace {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #eef1f3;
+}
+
+.tabs {
+  background-color: var(--panel-bg);
+  padding: 10px 20px 0 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tabs button {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.tabs button.active {
+  border-bottom: 3px solid var(--primary-color);
+  font-weight: 600;
+}
+
+.tabs button:disabled {
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 20px;
+  position: relative; /* For loader positioning */
+  overflow-y: auto;
+}
+
+.placeholder, .loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 1.2rem;
+  color: var(--text-light);
+}

@@ -1,0 +1,10 @@
+.map-view {
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+}
+/* This is important to ensure leaflet renders correctly inside a flex container */
+.leaflet-container {
+  height: calc(100vh - 160px); /* Adjust based on your header/tab height */
+  width: 100%;
+}

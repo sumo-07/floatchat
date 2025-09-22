@@ -12,7 +12,37 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
+:root {
+  --primary-color: #007bff;
+  --bg-color: #f4f7f6;
+  --panel-bg: #ffffff;
+  --border-color: #e0e0e0;
+  --text-dark: #333;
+  --text-light: #777;
+}
 
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex-grow: 1;
+  overflow: hidden; /* Prevents scrolling at the app level */
+}
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
